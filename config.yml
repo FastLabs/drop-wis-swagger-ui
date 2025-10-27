@@ -1,0 +1,7 @@
+---
+server:
+  type: simple
+logging:
+  level: INFO
+  loggers:
+    simple: DEBUG
